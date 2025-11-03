@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Main Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="menu-page-wrapper">
+  <!-- Navbar (open met ArrowUp) -->
+  <nav id="navbar" aria-hidden="true">
+    <ul>
+      <li class="nav-item selected" data-href="main.html">Home</li>
+      <li class="nav-item" data-href="1v1.html">1v1</li>
+      <li class="nav-item" data-href="daily.html">Daily</li>
+      <li class="nav-item" data-href="pc.html">Vs PC</li>
+      <li class="nav-item" data-href="help.html">Help</li>
+    </ul>
+  </nav>
+
+  <!-- Main menu -->
+  <main class="menu" role="navigation" aria-label="Hoofdmenu">
+    <div class="menu-item selected" data-action="1v1.html">1 vs 1</div>
+    <div class="menu-item" data-action="daily.html">Daily Challenge</div>
+    <div class="menu-item" data-action="pc.html">Vs PC</div>
+  </main>
+
+  <script src="menu.js"></script>
+</body>
+</html>

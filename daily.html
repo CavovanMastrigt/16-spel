@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daily Puzzle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="hamburger-container">
+      <div class="hamburger" tabindex="0" aria-label="menu">
+        <div></div><div></div><div></div>
+      </div>
+      <div class="dropdown">
+        <a href="help.html">help</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <h1 style="margin-top:18px">Daily Puzzle</h1>
+    <p style="max-width:820px;margin:6px auto 18px;">
+      Oplos puzzel: verwijder de juiste stenen. Elke puzzel is oplosbaar binnen 1 of 2 zetten.
+    </p>
+
+    <div style="display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap;">
+      <button id="newPuzzle" style="padding:10px 14px;border-radius:8px;border:none;background:var(--moss);color:#072;cursor:pointer;font-weight:700;">
+        Nieuwe puzzel
+      </button>
+      <div id="puzzleHint" style="color:var(--cream);opacity:.9"></div>
+    </div>
+
+    <div id="board" style="margin:28px auto;max-width:520px;"></div>
+
+    <div id="result" style="margin-top:18px;font-weight:700;"></div>
+  </main>
+
+  <script src="scrips.js"></script>
+  <script>
+    // signal scrips.js that this page is daily mode
+    window.GAME_MODE = "daily";
+  </script>
+</body>
+</html>
